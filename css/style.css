@@ -1,0 +1,132 @@
+:root{
+    --fuenteHeading: 'PT Sans', sans-serif;
+    --fuenteParrafos: 'Open Sans', sans-serif;
+
+    --primario: #784D3C;
+    --blanco: #ffffff;
+    --negro: #000000;
+
+}
+
+html{
+    box-sizing: border-box; /* para que los bordes no afecten en el ancho de los elementos */
+    font-size: 62.5%; /* para que 1 rem sea igual a 10px (1rem = 10px) */
+}
+
+*, *:before, *:after{
+    box-sizing: inherit; /* para hacerlo dinamico, respecto a su elemento padre */
+}
+
+body{
+    font-family: var(--fuenteParrafos);
+    font-size: 1.6rem;
+    line-height: 2; /* interlineado */
+}
+
+/* GLOBALES */
+
+.contenedor{
+    max-width: 120rem;
+    width: 90%;
+    margin: 0 auto; /* para centrar el contenido */
+}
+
+a{
+    text-decoration: none; /* Para quitarle a los enlaces el interlineado */
+}
+
+h1, h2, h3, h4{
+    font-family: var(--fuenteHeading);
+}
+
+h1{
+    font-size: 4.8rem;
+}
+
+h2{
+    font-size: 4rem;
+}
+
+h3{
+    font-size: 3.2rem;
+}
+
+h4{
+    font-size: 2.8rem;
+}
+
+img{
+    max-width: 100%;
+}
+
+/* UTILIDADES */
+
+/* Border es el que esta entre el padding y el margin */
+.no-margin{ /* espacio en exterior */
+    margin: 0; /* se usara en donde no necesitemos margenes que se aplican por default */
+}
+
+.no-padding{ /* espacio en interior */
+    padding: 0; /* se usara en donde no necesitemos el padding que se aplican por default */
+}
+
+.centrar-texto{
+    text-align: center;
+}
+
+/* HEADER */
+
+.header{
+    background-image: url(../img/banner.jpg);
+    height: 60rem; /* altura de la imagen */
+    background-size: cover; /* para que tome todo el espacio disponible */
+    background-repeat: no-repeat; /* para que no se repita la imagen */
+    background-position: center center; /* para centrar imagen verticalmente y horizontalmente */
+}
+
+.header_texto{
+    text-align: center;
+    color: var(--blanco);
+    margin-top: 5rem;
+}
+
+@media (min-width: 768px) {
+    .header_texto{
+        margin-top: 15rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .barra{
+        display: flex;
+        justify-content: space-between; /* PARA ALINEAR HORIZONTAMENTE */
+        align-items: center; /* PARA ALINEAR VERTICALMENTE */
+    }
+}
+
+.logo{
+    color: var(--blanco);
+}
+
+.logo_nombre{
+    font-weight: 400;
+}
+
+.logo_bold{
+    font-weight: 700;
+}
+
+@media (min-width: 768px) {
+    .navegacion{
+        display: flex; /* PARA QUE SE COLOQUE UNO DELANTE DEL OTRO */
+        gap: 2rem; /* SEPARACION ENTRE CADA ENLACE DE NAV */
+    }
+}
+
+.navegacion_enlace{
+    display: block; /* PARA QUE LOS ELEMENTOS ESTEN UNO DEBAJO DEL OTRO */
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--blanco);
+}
+
