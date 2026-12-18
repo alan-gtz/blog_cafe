@@ -38,7 +38,7 @@ a{
 
 h1, h2, h3, h4{
     font-family: var(--fuenteHeading);
-    line-height: 1.2;
+    line-height: 1.2; /* PARA ACOMODAR EL INTERLINEADO DE LOS HEADING */
 }
 
 h1{
@@ -106,6 +106,9 @@ img{
     }
 }
 
+.barra{
+    padding-top: 4rem;
+}
 .logo{
     color: var(--blanco);
 }
@@ -204,4 +207,9 @@ img{
     font-size: 2rem;
 }
 
+.footer{
+    background-color: var(--negro);
+    padding-bottom: 3rem;
+    margin-top: 4rem;
+}
 
