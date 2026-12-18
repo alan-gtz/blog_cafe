@@ -3,6 +3,7 @@
     --fuenteParrafos: 'Open Sans', sans-serif;
 
     --primario: #784D3C;
+    --gris: #e1e1e1;
     --blanco: #ffffff;
     --negro: #000000;
 
@@ -37,6 +38,7 @@ a{
 
 h1, h2, h3, h4{
     font-family: var(--fuenteHeading);
+    line-height: 1.2;
 }
 
 h1{
@@ -92,13 +94,13 @@ img{
 
 @media (min-width: 768px) {
     .header_texto{
-        margin-top: 15rem;
+        margin-top: 15rem; /* para que el margen de arriba cambie en disp grandes */
     }
 }
 
 @media (min-width: 768px) {
     .barra{
-        display: flex;
+        display: flex; /* PARA COLOCAR UNO FRENTE AL OTRO */
         justify-content: space-between; /* PARA ALINEAR HORIZONTAMENTE */
         align-items: center; /* PARA ALINEAR VERTICALMENTE */
     }
@@ -129,4 +131,77 @@ img{
     font-size: 1.8rem;
     color: var(--blanco);
 }
+
+@media (min-width: 768px) {
+    .contenido-principal{
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        column-gap: 4rem;
+    }
+}
+
+.entrada{
+    border-bottom: 1px solid var(--gris); 
+    margin-bottom: 2rem;
+}
+
+.entrada:last-of-type{ /* PARA SELECCIONAR LA ULTIMA ENTRADA */
+    border: none;
+    margin-bottom: 0;
+}
+
+.boton{
+    display: block; /* PARA QUE TOME EL ESPACIO QUE TENGA DISPONIBLE */
+    font-family: var(--fuenteHeading);
+    color: var(--blanco);
+    text-align: center; /* ALINEAR HORIZONTALMENTE */
+    padding: 1rem 3rem; 
+    font-size: 1.8rem;
+    text-transform: uppercase; /* CONVERTIR A MAYUSCULAS */
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+    .boton{
+        display: inline-block; /* PARA QUE RESPETE EL MARGIN O EL WIDTH SI ES QUE SE AÑADE */
+    }
+}
+
+.boton-primario{
+    background-color: var(--negro);
+}
+
+.boton-secundario{
+    background-color: var(--primario);
+}
+
+.cursos{
+    list-style: none; /* PARA QUITAR LAS VIÑETAS DE LA LISTA */
+}
+
+.widget-curso{
+    border-bottom: 1px solid var(--gris);
+    margin-bottom: 2rem;
+}
+
+.widget-curso:last-of-type{ /* PARA SELECCIONAR EL ULTIMO */
+    border: none;
+    margin-bottom: 0;
+}
+
+.widget-curso_label{
+    font-family: var(--fuenteHeading);
+    font-weight: bold;
+}
+
+.widget-curso_info{
+    font-family: var(--fuenteHeading);
+    font-weight: normal;
+}
+.widget-curso_label,
+.widget-curso_info{
+    font-size: 2rem;
+}
+
 
