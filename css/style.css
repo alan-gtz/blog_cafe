@@ -213,3 +213,12 @@ img{
     margin-top: 4rem;
 }
 
+/* SOBRE NOSOTROS */
+
+@media (min-width: 768px) {
+    .sobre-nosotros{
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* DEFINIR EL ESPACIO DE LAS 3 COLUMNAS */
+        column-gap: 2rem; /* SEPARACION ENTRE COLUMNAS */
+    }
+}
