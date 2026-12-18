@@ -212,4 +212,34 @@ img{
     padding-bottom: 3rem;
     margin-top: 4rem;
 }
+/* CURSOS */
+.curso{
+    padding: 3rem 0;
+    border-bottom: 1px solid var(--gris);   
+}
 
+.curso:last-of-type{
+    border: none;
+}
+
+@media (min-width: 768px) {
+    .curso{
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        column-gap: 2rem;    
+    }
+}
+
+.curso_label{
+    font-family: var(--fuenteHeading);
+    font-weight: bold;
+}
+
+.curso_info{
+    font-family: var(--fuenteHeading);
+    font-weight: normal;
+}
+.curso_label,
+.curso_info{
+    font-size: 2rem;
+}
